@@ -1,16 +1,30 @@
-## Hi there 👋
+### 👋 Merhaba, Ben Samet!
 
-<!--
-**sameettaltn/sameettaltn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bilgisayar Programcılığı öğrencisiyim ve toplumsal fayda sağlayan teknolojiler geliştirmeye odaklanıyorum. Şu anda afet yönetimi üzerine gerçek zamanlı sistemler geliştiriyorum.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Öne Çıkan Projem: LifeLink 📡
+
+**LifeLink**, afet durumlarında kazazedelerin konum tabanlı olarak saniyeler içinde yardım çağrısı bırakabildiği ve komuta merkezinden anlık takip edilebildiği bir web tabanlı yönetim sistemidir.
+
+* 🔴 **Acil Durum Önceliği:** Enkaz ve acil yardım çağrılarını otomatik olarak en üste taşır.
+* 📍 **GPS Entegrasyonu:** Tek tuşla hassas konum tespiti yapar.
+* 🗺️ **Akıllı Harita:** Uydu ve sokak görünümü arasında otomatik geçiş yaparak arazi analizi sağlar.
+* 📱 **Mobil Uyumlu:** Herhangi bir uygulama indirmeden QR kod ile çalışır.
+
+[Proje Kodlarını İncele](https://github.com/sameettaltn/LifeLink-Afet-Sistemi)
+
+---
+
+### 🛠️ Kullandığım Teknolojiler
+
+* **Diller:** Python, JavaScript, HTML5, CSS3
+* **Araçlar:** Flask, Leaflet.js, SQLite, Ngrok
+* **IDE:** Visual Studio Code
+
+---
+
+📫 **İletişim:** [www.linkedin.com/in/samet-alim-altun-436116342
+
+] | [sfmmaltun@gmail.com]
